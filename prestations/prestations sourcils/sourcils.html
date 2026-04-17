@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="sourcils.html">Prestations Sourcils</a>
+                    <a href="../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="../prestations epilations /epilations.html">Épilations</a>
+                    <a href="../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../prestations bronzage/bronzage.html">Bronzage</a>
+                    <a href="../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>BEAUTÉ DES / <br> SOURCILS</h1>
+            <p class="description">
+                Sublimez votre visage avec nos prestations dédiées aux sourcils. Du Browlift pour une ligne redessinée et volumineuse à la restructuration précise, nous adaptons chaque technique à votre morphologie pour un regard harmonieux et structuré.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="price-row"><span class="service-name">Épilation sourcils (entretien)</span><span class="price-value">10 €</span></div>
+            <div class="price-row"><span class="service-name">Restructuration sourcils</span><span class="price-value">15 €</span></div>
+            <div class="price-row"><span class="service-name">Browlift</span><span class="price-value">45 €</span></div>
+            <div class="price-row"><span class="service-name">Browlift + Teinture</span><span class="price-value">50 €</span></div>
+            <div class="price-row"><span class="service-name">Browlift + Teinture + Soin Botox</span><span class="price-value">55 €</span></div>
+            <div class="price-row"><span class="service-name">Teinture sourcils</span><span class="price-value">10 €</span></div>
+        </section>
+
+        <div class="carousel-container">
+            <div class="carousel" id="carousel-sourcils">
+                <img src="image3.jpg" alt="Sourcils 1" class="active">
+                <img src="image4.jpg" alt="Sourcils 2">
+            </div>
+        </div>
+
+        <div class="separator"></div>
+
+        <section class="hero">
+            <h1>NOS TEINTURES</h1>
+            <p class="description">
+                Découvrez nos techniques de coloration pour intensifier votre regard. Des sourcils aux cils, nos teintures apportent profondeur et définition pour un résultat impeccable sans maquillage.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="price-row"><span class="service-name">Teinture des Sourcils</span><span class="price-value">15 €</span></div>
+            <div class="price-row"><span class="service-name">Teinture hybride</span><span class="price-value">20 €</span></div>
+            <div class="price-row"><span class="service-name">Teinture hybride (Cils)</span><span class="price-value">20 €</span></div>
+        </section>
+
+        <div class="carousel-container">
+            <div class="carousel" id="carousel-teintures">
+                <img src="image5.JPG" alt="Teinture 1" class="active">
+                <img src="image6.JPG" alt="Teinture 2">
+            </div>
+        </div>
+
+        <div class="separator"></div>
+
+        <section class="hero">
+            <h1>HALAL BROW</h1>
+            <p class="description">
+                Une alternative douce et respectueuse pour redéfinir votre ligne de sourcils. Profitez d'un résultat net et sophistiqué grâce à nos techniques spécifiques.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="price-row"><span class="service-name">Henna Brows</span><span class="price-value">15 €</span></div>
+            <div class="price-row"><span class="service-name">Forfait Henna Brows + halal brow</span><span class="price-value">60 €</span></div>
+            <div class="price-row"><span class="service-name">Forfait Henna Brows + Épilation</span><span class="price-value">55 €</span></div>
+            <div class="price-row"><span class="service-name">HALAL BROWS (Alternative à l'épilation)</span><span class="price-value">20 €</span></div>
+        </section>
+
+        <div class="carousel-container">
+            <div class="carousel" id="carousel-halal">
+                <img src="image 7.JPG" alt="Halal Brow 1" class="active">
+                <img src="image8.JPG" alt="Halal Brow 2">
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function setupCarousel(id) {
+            const imgs = document.querySelectorAll(`#${id} img`);
+            let curr = 0;
+            setInterval(() => {
+                imgs[curr].classList.remove('active');
+                curr = (curr + 1) % imgs.length;
+                imgs[curr].classList.add('active');
+            }, 6000);
+        }
+
+        setupCarousel('carousel-sourcils');
+        setupCarousel('carousel-teintures');
+        setupCarousel('carousel-halal');
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>

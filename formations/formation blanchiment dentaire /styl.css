@@ -1,0 +1,59 @@
+/* --- DESIGN GLOBAL --- */
+* { box-sizing: border-box; }
+body {
+    margin: 0; padding: 0;
+    background-color: #F5F5F5; color: #333;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+}
+
+header {
+    display: flex; justify-content: space-between;
+    align-items: center; padding: 20px 10%;
+    background: #fff;
+}
+.logo { width: 140px; height: auto; } /* Empêche le logo d'être géant */
+
+nav a {
+    text-decoration: none; color: #000;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px; font-weight: 700;
+    margin-left: 25px;
+}
+
+/* Dropdown Menu */
+.dropdown { position: relative; display: inline-block; }
+.dropdown-content {
+    display: none; position: absolute;
+    background-color: #fff; min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    z-index: 100; text-align: left;
+}
+.dropdown:hover .dropdown-content { display: block; }
+.dropdown-content a {
+    color: #333; padding: 12px; display: block; margin: 0; font-weight: 300;
+}
+
+/* --- TEXTES FORMATION --- */
+.hero h1 { font-family: 'Montserrat', sans-serif; font-size: 24px; margin-top: 40px; }
+.price-highlight {
+    font-size: 1.3rem; font-weight: 700; border-top: 2px solid #000;
+    display: inline-block; padding-top: 5px;
+}
+
+.program-content { max-width: 700px; margin: 40px auto; text-align: left; padding: 0 20px; }
+.program-block ul { list-style: none; padding: 0; }
+.program-block li { padding: 8px 0; border-bottom: 1px solid #eee; font-family: 'Montserrat', sans-serif; font-weight: 300; }
+
+/* --- FORMULAIRE --- */
+.enrollment-section { background: #fff; padding: 50px 20px; }
+.form-container { max-width: 500px; margin: 0 auto; }
+.form-group { margin-bottom: 15px; }
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 12px; border: 1px solid #ddd; font-family: 'Montserrat', sans-serif;
+}
+.submit-button {
+    width: 100%; padding: 15px; background: #000; color: #fff; border: none;
+    font-weight: 700; cursor: pointer;
+}
+.submit-button:hover { background: #333; }

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="../prestations epilations /epilations.html">Épilations</a>
+                    <a href="../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="bronzage.html">Bronzage</a>
+                    <a href="../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Bronzage</h1>
+            <p class="description">
+                Obtenez un teint hâlé et lumineux sans exposition aux UV. Notre technique de Spray Tan vous offre un bronzage uniforme, naturel et instantané, adapté à votre carnation pour un effet "retour de vacances" immédiat.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Spray TAN intégral + KIT ENTRETIEN</span>
+                    <span class="price-value">40 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">
+                        Un bronzage complet du corps et du visage. Ce forfait inclut un kit d'entretien pour prolonger la durée de votre éclat à la maison.
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Spray TAN intégral 15mn</span>
+                    <span class="price-value">30 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">
+                        Une séance rapide et efficace pour un résultat doré en seulement 15 minutes. Idéal pour un événement de dernière minute !
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleText(btn) {
+            const container = btn.nextElementSibling;
+            if (container.style.display === "block") {
+                container.style.display = "none";
+                btn.innerText = "Voir plus";
+            } else {
+                container.style.display = "block";
+                btn.innerText = "Voir moins";
+            }
+        }
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>

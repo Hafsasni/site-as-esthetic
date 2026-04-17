@@ -1,0 +1,81 @@
+/* --- BASE --- */
+* { box-sizing: border-box; }
+body {
+    margin: 0; padding: 0;
+    background-color: #F5F5F5; color: #333;
+    font-family: 'Playfair Display', serif;
+    text-align: center; 
+}
+
+/* --- HEADER & DROPDOWN --- */
+header {
+    display: flex; justify-content: space-between;
+    align-items: center; padding: 30px 10%;
+}
+.logo { width: 150px; height: auto; }
+nav { display: flex; align-items: center; }
+nav a {
+    text-decoration: none; color: #000;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px; font-weight: 700;
+    margin-left: 30px; letter-spacing: 1.2px;
+    position: relative; padding-bottom: 5px;
+}
+nav a.active::after {
+    content: ""; position: absolute; bottom: 0; left: 0;
+    width: 100%; height: 1.5px; background-color: #000;
+}
+
+/* Menu déroulant */
+.dropdown { position: relative; display: inline-block; }
+.dropdown-content {
+    display: none; position: absolute;
+    background-color: #fff; min-width: 220px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    z-index: 100; text-align: left; margin-top: 5px;
+}
+.dropdown-content a {
+    color: #333; padding: 12px 16px; margin-left: 0;
+    display: block; font-weight: 300; border-bottom: 1px solid #f2f2f2;
+}
+.dropdown:hover .dropdown-content { display: block; }
+
+/* --- CONTENU --- */
+h1 {
+    font-family: 'Montserrat', sans-serif; font-weight: 300;
+    font-size: 28px; letter-spacing: 4px; margin: 60px auto 40px;
+}
+.description {
+    max-width: 580px; margin: 0 auto 70px;
+    font-size: 16px; line-height: 1.8; padding: 0 20px;
+}
+
+/* --- PRESTATIONS & VOIR PLUS --- */
+.pricing-table { max-width: 650px; margin: 0 auto 100px; padding: 0 20px; }
+.service-block { margin-bottom: 30px; text-align: left; }
+.price-row {
+    display: flex; justify-content: space-between;
+    font-size: 18px; margin-bottom: 5px;
+}
+.toggle-btn {
+    background: none; border: none; color: #aaa;
+    font-family: 'Playfair Display', serif; font-style: italic;
+    font-size: 12px; cursor: pointer; text-decoration: underline; padding: 0;
+}
+.extra-text {
+    display: none; margin-top: 15px; font-size: 14px;
+    color: #777; line-height: 1.6; text-align: justify;
+}
+
+/* --- IMAGE --- */
+.landscape-image-container { padding: 0 5% 100px; }
+.landscape-image {
+    width: 100%; max-width: 900px; height: 500px;
+    object-fit: cover; border-radius: 5px;
+}
+
+/* --- MOBILE --- */
+@media (max-width: 768px) {
+    header { flex-direction: column; gap: 20px; }
+    .landscape-image { height: 300px; }
+}

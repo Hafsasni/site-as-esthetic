@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Esthetic : institut de beauté</title>
+    
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+    <header>
+        <a href="../../index.html" class="logo-link">
+            <img src="/1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../../formations.html" class="active">FORMATIONS</a>
+            <div class="dropdown">
+                <a href="#">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="../../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="../../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="../../prestations epilations /epilations.html">Épilations</a>
+                    <a href="../../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../../prestations bronzage /bronzage.html">Bronzage</a>
+                    <a href="../../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+            <a href="../../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>PROGRAMME FORMATION <br> BLANCHIMENT DENTAIRE</h1>
+            <div class="formation-header-details">
+                <p><strong>DURÉE :</strong> 1 JOURNÉE</p>
+                <p><strong>FORMATEUR :</strong> DRADRI AZIZA</p>
+                <p class="price-highlight">TARIF : 750€ (AVEC KIT)</p>
+            </div>
+        </section>
+
+        <section class="program-content">
+            <div class="program-block">
+                <h3>OBJECTIFS PÉDAGOGIQUES</h3>
+                <ul>
+                    <li>Maîtriser les connaissances théoriques du Blanchiment dentaire</li>
+                    <li>Savoir appliquer les techniques enseignées</li>
+                    <li>Savoir appliquer les procédures d'hygiène</li>
+                    <li>Savoir utiliser les bons outils correctement</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="enrollment-section">
+            <div class="form-container">
+                <h2>S'INSCRIRE</h2>
+                <form action="contact.php" method="POST" class="styled-form">
+                    <div class="form-group">
+                        <input type="text" name="nom" placeholder="Nom & Prénom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="telephone" placeholder="Numéro de téléphone" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="mode_formation" required>
+                            <option value="" disabled selected>Mode de formation</option>
+                            <option value="Présentiel">Présentiel</option>
+                            <option value="Visio">Visio (e-learning)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="motivation" placeholder="Votre motivation" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">VALIDER L'INSCRIPTION</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="../../config.js"></script>
+</body>
+</html>

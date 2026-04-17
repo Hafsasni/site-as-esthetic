@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="regard.html">Rehaussement de Cils</a>
+                    <a href="../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="../prestations epilations /epilations.html">Épilations</a>
+                    <a href="../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../prestations bronzage /bronzage.html">Bronzage</a>
+                    <a href="../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>LASH BOTOX / <br> REHAUSSEMENT DE CIL</h1>
+            <p class="description">
+                Découvrez notre prestation de rehaussement de cils avec teinture pour des cils visiblement plus longs, volumineux et intensément noirs. Cette technique met en valeur votre regard naturellement, vous offrant un regard plus ouvert et lumineux, sans besoin de mascara. Profitez d'un effet glamour durable en une seule séance !
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="price-row">
+                <span class="service-name">Réhaussement de cils</span>
+                <span class="price-value">50 €</span>
+            </div>
+            <div class="price-row">
+                <span class="service-name">Réhaussement de cils + teinture de cils</span>
+                <span class="price-value">55 €</span>
+            </div>
+            <div class="price-row">
+                <span class="service-name">Réhaussement de cils + teinture + LashBotox</span>
+                <span class="price-value">60 €</span>
+            </div>
+            <div class="price-row">
+                <span class="service-name">Formule Duo : Réhaussement de cils + Teinture (offerte)</span>
+                <span class="price-value">100 €</span>
+            </div>
+            <div class="price-row">
+                <span class="service-name">Formule Duo : Réhaussement + Teinture (offerte) + LashBotox</span>
+                <span class="price-value">110 €</span>
+            </div>
+            <div class="price-row">
+                <span class="service-name">Teinture de Cils</span>
+                <span class="price-value">15 €</span>
+            </div>
+        </section>
+
+        <div class="carousel-container">
+            <div class="carousel" id="carousel">
+                <img src="image1.jpg" alt="1" class="active">
+                <img src="image2.jpg" alt="2">
+                <img src="image3.jpg" alt="3">
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const imgs = document.querySelectorAll('#carousel img');
+        let curr = 0;
+        if (imgs.length > 0) {
+            setInterval(() => {
+                imgs[curr].classList.remove('active');
+                curr = (curr + 1) % imgs.length;
+                imgs[curr].classList.add('active');
+            }, 7000);
+        }
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>

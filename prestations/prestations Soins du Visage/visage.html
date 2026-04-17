@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="visage.html">Soins du Visage</a>
+                    <a href="../prestations epilations /epilations.html">Épilations</a>
+                    <a href="../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../prestations bronzage /bronzage.html">Bronzage</a>
+                    <a href="../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>SOINS DU VISAGE</h1>
+            <p class="description">
+                Découvrez notre gamme de soins experts pour retrouver une peau éclatante, lisse et purifiée. Chaque traitement est adapté à vos besoins spécifiques.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Peeling aux algues Visages</span><span class="price-value">100 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation de rehaussement de cils avec teinture pour des cils visiblement plus longs, volumineux et intensément noirs. Cette technique met en valeur votre regard naturellement, vous offrant un regard plus ouvert et lumineux, sans besoin de mascara. Profitez d'un effet glamour durable en une seule séance !</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">FORFAIT 3 séances peeling aux algues naturel</span><span class="price-value">275 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">FORFAIT 5 séances peeling aux algues naturel</span><span class="price-value">450 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Soin nettoyant - 30 min</span><span class="price-value">40 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">HydraFacial 1h</span><span class="price-value">80 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">HydraFacial + Dermaplaning</span><span class="price-value">120 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Dermaplaning</span><span class="price-value">50 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">BB Glow 1h</span><span class="price-value">75 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">BB Glow - 3 Séances</span><span class="price-value">210 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Microneedling 1h</span><span class="price-value">80 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Microneedling - 4 séances</span><span class="price-value">288 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Microneedling - 6 séances</span><span class="price-value">410 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">HydraFacial & Microneedling 1h30</span><span class="price-value">140 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Microneedling + BB Glow 1h30</span><span class="price-value">130 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Microneedling + BB Glow - 4 séances</span><span class="price-value">460 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation...</div></div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleText(btn) {
+            const container = btn.nextElementSibling;
+            if (container.style.display === "block") {
+                container.style.display = "none";
+                btn.innerText = "Voir plus";
+            } else {
+                container.style.display = "block";
+                btn.innerText = "Voir moins";
+            }
+        }
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>

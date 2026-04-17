@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="epilations.html">Épilations</a>
+                    <a href="../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../prestations bronzage /bronzage.html">Bronzage</a>
+                    <a href="../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>EPILATIONS</h1>
+            <p class="description">
+                Découvrez nos prestations d'épilation pour une peau douce et nette. Nous utilisons des techniques adaptées à chaque zone pour votre confort.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">1/2 Jambes + Maillot simple + Aisselles</span><span class="price-value">39 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Découvrez notre prestation d'épilation professionnelle pour une peau lisse et douce. Nous utilisons une cire adaptée pour minimiser l'inconfort et garantir un résultat impeccable pendant plusieurs semaines.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Jambes Complètes + Maillot simple + Aisselles</span><span class="price-value">45 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Soin complet incluant les jambes entières pour une netteté totale.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">1/2 Jambes + Maillot échancré + Aisselles</span><span class="price-value">47 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Une épilation précise pour un résultat soigné.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Jambes complètes + Maillot échancré + Aisselles</span><span class="price-value">51 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Le forfait idéal pour une épilation longue durée.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">1/2 Jambes + Maillot intégral + Aisselles</span><span class="price-value">53 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Confort et douceur absolue sur toutes les zones.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Jambes complètes + Maillot intégral + Aisselles</span><span class="price-value">61 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">La solution complète pour une peau parfaite.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Restructuration sourcils</span><span class="price-value">20 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Redéfinition de la ligne pour harmoniser votre regard.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Sourcils entretien mensuel</span><span class="price-value">15 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Nettoyage de la ligne existante.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Lèvre</span><span class="price-value">9 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation douce de la zone supérieure des lèvres.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Nez</span><span class="price-value">6 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation rapide et efficace des narines.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Visage <small>(Les sourcils ne sont pas compris)</small></span><span class="price-value">18 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Nettoyage complet du duvet facial.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Aisselles</span><span class="price-value">15 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Zone sensible traitée avec douceur.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">1/2 Jambes</span><span class="price-value">18 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation des demi-jambes (jusqu'au genou).</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Cuisses</span><span class="price-value">18 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation du haut des jambes.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Bras</span><span class="price-value">18 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation complète des bras.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Jambe Entière</span><span class="price-value">25 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Douceur sur toute la longueur de la jambe.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Maillot Simple</span><span class="price-value">15 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Nettoyage des bords classiques.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Maillot Echancré</span><span class="price-value">19 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation plus profonde que le maillot simple.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Maillot Intégral <small>(Inter fessier + 5€)</small></span><span class="price-value">15 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Retrait complet des poils sur la zone.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Ventre</span><span class="price-value">17 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation de la zone abdominale.</div></div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Fesses</span><span class="price-value">15 €</span></div>
+                <div class="expand-container"><button class="toggle-btn" onclick="toggleText(this)">Voir plus</button><div class="extra-text">Épilation des fessiers.</div></div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleText(btn) {
+            const container = btn.nextElementSibling;
+            if (container.style.display === "block") {
+                container.style.display = "none";
+                btn.innerText = "Voir plus";
+            } else {
+                container.style.display = "block";
+                btn.innerText = "Voir moins";
+            }
+        }
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="../prestations blanchiment dentaire/blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../prestations bronzage /bronzage.html">Bronzage</a>
+                    <a href="bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>BIEN-ÊTRE / <br> CORPS ET VISAGE</h1>
+            <p class="description">
+                Offrez-vous un moment de détente absolue avec nos soins signatures. Des techniques de drainage lymphatique aux massages sculptants pour le visage, chaque séance est pensée pour votre revitalisation et votre sérénité.
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Drainage lymphatique (Corps)</span>
+                    <span class="price-value">130 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Soin permettant de stimuler la circulation lymphatique pour détoxifier l'organisme.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Remodelage (Corps)</span>
+                    <span class="price-value">130 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Massage tonique destiné à sculpter les formes et lisser les capitons.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Drainage + Remodelage (Cure 5 séances)</span>
+                    <span class="price-value">550 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Cure intensive combinant les deux techniques pour un résultat optimal.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Miracle Face (Visage)</span>
+                    <span class="price-value">60 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Effet liftant immédiat qui dégonfle et redessine les contours du visage.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row">
+                    <span class="service-name">Soin Visage Signature</span>
+                    <span class="price-value">80 €</span>
+                </div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Soin personnalisé pour apporter éclat et hydratation profonde.</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="landscape-image-container">
+            <img src="bienetre.png" alt="Ambiance Bien-être" class="landscape-image">
+        </div>
+    </main>
+
+    <script>
+        function toggleText(btn) {
+            const container = btn.nextElementSibling;
+            if (container.style.display === "block") {
+                container.style.display = "none";
+                btn.innerText = "Voir plus";
+            } else {
+                container.style.display = "block";
+                btn.innerText = "Voir moins";
+            }
+        }
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>

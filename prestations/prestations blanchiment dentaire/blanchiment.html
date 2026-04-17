@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AS Esthetic : institut de beauté</title>
+    <link rel="icon" type="image/png" href="/1x/Plan de travail 1.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <img src="../1x/Plan de travail 1.png" alt="Logo AS" class="logo">
+        </a>
+        <nav>
+            <a href="../formations.html">FORMATIONS</a>
+            
+            <div class="dropdown">
+                <a href="#" class="active">PRESTATIONS</a>
+                <div class="dropdown-content">
+                    <a href="../prestations sourcils/sourcils.html">Prestations Sourcils</a>
+                    <a href="../prestations rehaussement de cils/regard.html">Rehaussement de Cils</a>
+                    <a href="../prestations Soins du Visage/visage.html">Soins du Visage</a>
+                    <a href="../prestations epilations /epilations.html">Épilations</a>
+                    <a href="blanchiment.html">Blanchiment Dentaire</a>
+                    <a href="../prestations bronzage /bronzage.html">Bronzage</a>
+                    <a href="../prestations bien-etre/bien-etre.html">Bien-être</a>
+                </div>
+            </div>
+
+            <a href="../voirplus.html">VOIR PLUS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Blanchiment Dentaire</h1>
+            <p class="description">
+                Redonnez de l'éclat à votre sourire grâce à nos techniques de blanchiment dentaire professionnel. Nous utilisons des produits sûrs et efficaces pour gagner plusieurs teintes en une seule séance, tout en préservant la sensibilité de vos dents. Un sourire lumineux pour un effet bonne mine immédiat !
+            </p>
+        </section>
+
+        <section class="pricing-table">
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Blanchiment dentaire - 1 séance</span><span class="price-value">80 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Une séance complète pour un éclaircissement visible et naturel dès le premier rendez-vous.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Blanchiment dentaire - 1 séance + KIT ENTRETIEN</span><span class="price-value">90 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Inclut une séance en cabinet et un kit à domicile pour prolonger la blancheur de vos dents.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">2 eme Séance de Blanchiment Dentaire</span><span class="price-value">60 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Séance de retouche conseillée pour stabiliser et intensifier le résultat final.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Blanchiment dentaire - 2 séances</span><span class="price-value">140 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Le forfait idéal pour un changement de teinte significatif et durable.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Blanchiment dentaire - 3 séances</span><span class="price-value">190 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Cure intensive pour les sourires les plus ternes ou pour une blancheur éclatante maximale.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">BLANCHIMENT DENTAIRE EN DUO : 1 séance</span><span class="price-value">140 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Venez à deux et profitez d'un tarif préférentiel pour une séance de blanchiment simultanée.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">BLANCHIMENT DENTAIRE EN DUO : 1 séance + KIT ENTRETIEN</span><span class="price-value">160 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">La séance duo avec deux kits d'entretien offerts pour un sourire parfait à deux.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">Offre Duo : 2 séances</span><span class="price-value">250 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Deux séances complètes pour chaque personne (forfait duo avantageux).</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">BLANCHIMENT DENTAIRE EN DUO</span><span class="price-value">120 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Offre duo simplifiée pour un coup d'éclat immédiat.</div>
+                </div>
+            </div>
+
+            <div class="service-block">
+                <div class="price-row"><span class="service-name">BLANCHIMENT DENTAIRE EN DUO + 2 KIT ENTRETIEN</span><span class="price-value">140 €</span></div>
+                <div class="expand-container">
+                    <button class="toggle-btn" onclick="toggleText(this)">Voir plus</button>
+                    <div class="extra-text">Soin duo complet incluant les kits pour conserver vos résultats longtemps.</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="carousel-container">
+            <div class="carousel">
+                <img src="imageblanchiment.JPG" alt="Blanchiment Avant/Après" class="carousel-img active">
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function toggleText(btn) {
+            const container = btn.nextElementSibling;
+            if (container.style.display === "block") {
+                container.style.display = "none";
+                btn.innerText = "Voir plus";
+            } else {
+                container.style.display = "block";
+                btn.innerText = "Voir moins";
+            }
+        }
+    </script>
+    <script src="../config.js"></script>
+</body>
+</html>
